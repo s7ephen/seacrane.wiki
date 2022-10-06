@@ -56,19 +56,45 @@ They keep everything "level" as you go about doing the work.
 # Examples
 Some examples of Seacrane usage.
 
+## Built-in Webchat
+
+### Webchat Setup
+https://user-images.githubusercontent.com/27945/194397491-9fabf855-3603-470c-9a7d-4d7efdfed761.mp4
+
+### Using Webchat
+
+https://user-images.githubusercontent.com/27945/194397567-2552685f-40cd-4578-a650-a3fce2bf4801.mp4
+
 ## Multicast Chat
 
-## Webchat
-https://github.com/s7ephen/seacrane/wiki/screencaps/WebChatSetup.mp4
-https://github.com/s7ephen/seacrane/wiki/screencaps/WebChatDesktop.mp4
+https://user-images.githubusercontent.com/27945/194397657-46816e28-bed5-40b7-a96e-dfde6394eacb.mp4
 
-## QRCode Encoder
+## File Encryption
 
-## QRCode Decoder
+https://user-images.githubusercontent.com/27945/194398456-754feb17-84ea-4387-ab50-00e2336241c0.mp4
 
-## TCP/UDP Listener
+## QRCode Encoder/Decoder (qrcode)
+https://user-images.githubusercontent.com/27945/194396970-a3d2fca3-037e-41ae-b9ff-f10ab01a8061.mp4
 
-## Getting IP
+## Getting the local and public IP (getip)
+https://user-images.githubusercontent.com/27945/194397324-5ef03f3a-323d-405e-9517-973fc855cfc2.mp4
+
+## Receive a file via HTTP (httprecv)
+
+https://user-images.githubusercontent.com/27945/194397954-b21caf27-aa8b-44a9-88b6-c28468edf64a.mp4
+
+## Share a directory via http (httpdir)
+
+https://user-images.githubusercontent.com/27945/194397981-8f6447ec-bb6f-4c22-9586-63b82a882b2e.mp4
+
+## Finding Duplicate Files (and making a directory snapshot) (filedups)
+
+https://user-images.githubusercontent.com/27945/194398642-bd55774d-58e3-45b5-9df5-70428d095df3.mp4
+
+## Zip up a directory (zipdir)
+
+https://user-images.githubusercontent.com/27945/194398725-eb85d267-c904-4eec-8c2a-5ecf649abcc1.mp4
+
 
 # Commands
 A summary of Seacrane Commands (similar to the 'help').
