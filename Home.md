@@ -3,17 +3,29 @@ Seacrane is a thing to help you do things.
 
 # Description/Summary
 A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX, Android, MIPS, x86, ARM). 
+It is designed to hopefully relieve the tableflipping rage induced when you're trying to do simple things (quickly) as you move between machines/phones/embedded devices and DON'T want to install elaborate software or use yet another stupid cloud service. It packs all this stuff in a single binary.
+This includes stuff like:
+- encrypt a file
+- download a file from another device
+- upload a file to another device
+- proxy through another machine (SOCKs or tcpport)
+- base64 encode/decode something
+- share a clipboard copy/paste buffer with another device
+- chat on a LAN
+- send a secret (encrypted message)
+- and more (see the [examples](#examples-usage--demos) section or the [list of commands](#full-list-of-commands))
+
 
 # What do you use it for (Use-Cases)?
 |Use Case | Command(s)/Feature(s) |
 |-|-|
-|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](#built-in-webchat), QR file encode|
+|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](#built-in-webchat), [QR file encode](#qrcode-encoderdecoder-qrcode)|
 |Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](#receive-a-file-via-http-httprecv))|
 |Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
 |I need to make a QRCode really quickly|[qrcode](#qrcode-encoderdecoder-qrcode)|
 |I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](#file-encryption)|
 |I need to decode a QRCode and dont want to use a cloud service|[qrcode](#qrcode-encoderdecoder-qrcode)|
-|On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS),[portforward](#port-forwarding-portforward)|
+|On my network, only one of my computers is allowed to connect to the internet but another needs access.| [Socksproxy](#socks-proxy), Socksproxy CONNECT (aka TCP over SOCKS),[portforward](#port-forwarding-portforward)|
 |I want to copy *only* unique files from my bloated Download directory.| [filedups](/wiki#finding-duplicate-files-and-making-a-directory-snapshot-filedups)|
 |I need to extract all the URLs from a log file. | findurls|
 |I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
