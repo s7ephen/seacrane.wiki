@@ -19,7 +19,7 @@ A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX
 |I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
 |I'm on an embedded system with no compiler and there is no curl or wget| httpdl|
 |I'm on an embedded system with no compiler and there is no uuencode/base64| base64enc/base64dec, string_base64(enc/dec)|
-|I have a directory full of images that I want to "grep" for text in the image.| |
+|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](./wiki#ocr-images-in-a-directory)|
 
 # Why?
 
@@ -107,7 +107,7 @@ Some examples of Seacrane usage.
 ok, this didnt make it into seacrane ;-)
 https://hub.docker.com/r/sa7ori/ocrdocker
 ![ocrdockerbonus.gif](./gifs/ocrdockerbonus.gif)
-[MP4 version](./screencaps/ocrdockerbonus.mp4)
+[Full 90second MP4 version](./screencaps/ocrdockerbonus.mp4)
 
 
 # Commands
