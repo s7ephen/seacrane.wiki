@@ -1,3 +1,4 @@
+A thing to help you do things.
 ![MainHelp](./gifs/MainHelp_2x.gif)
 
 # Description/Summary
