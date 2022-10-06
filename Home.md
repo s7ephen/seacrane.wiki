@@ -12,15 +12,15 @@ You can obviously clone and compile the project yourself, but if you need a quic
 
 |OS Arch| Supported? | Download Link**|
 |:-:|:-:|-| 
-|Windows x86| &#x2611; | [../bins/seacrane.exe](../bins/seacrane.exe) | 
-|Linux x86| &#x2611; | [../bins/seacrane](../bins/seacrane) |
-|Linux ARM| &#x2611; | [../bins/seacrane-arm](../bins/seacrane-arm) |
-|Linux MIPS| &#x2611; | [../bins/seacrane-mips](../bins/seacrane-mips) |
-|Linux MIPS (le)| &#x2611; | [../bins/seacrane-mips-le](../bins/seacrane-mips-le) |
-|Linux MIPS (sf)| &#x2611; | [../bins/seacrane-mips-sf](../bins/seacrane-mips-sf) |
-|OSX ARM|&#x2611;| [../bins/seacrane-osxarm](../bins/seacrane-osxarm) |
-|OSX x86| &#x2611; | [../bins/seacrane-osx](../bins/seacrane-osx) |
-|Android ARM| &#x2611; | [../bins/seacrane-android](../bins/seacrane-android) |
+|Windows x86| &#x2611; | [../bin/seacrane.exe](../bin/seacrane.exe) | 
+|Linux x86| &#x2611; | [../bin/seacrane](../bin/seacrane) |
+|Linux ARM| &#x2611; | [../bin/seacrane-arm](../bin/seacrane-arm) |
+|Linux MIPS| &#x2611; | [../bin/seacrane-mips](../bin/seacrane-mips) |
+|Linux MIPS (le)| &#x2611; | [../bin/seacrane-mips-le](../bin/seacrane-mips-le) |
+|Linux MIPS (sf)| &#x2611; | [../bin/seacrane-mips-sf](../bin/seacrane-mips-sf) |
+|OSX ARM|&#x2611;| [../bin/seacrane-osxarm](../bin/seacrane-osxarm) |
+|OSX x86| &#x2611; | [../bin/seacrane-osx](../bin/seacrane-osx) |
+|Android ARM| &#x2611; | [../bin/seacrane-android](../bin/seacrane-android) |
 |Android APK bundle| &#x1F5F8; | (coming) | 
 |Apple iOS (arm)| &#x1F5F8; built but not on App Store | NA | 
 |JS/WebAssembly| &#x10102; | NA | 
