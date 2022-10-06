@@ -1,4 +1,4 @@
-A thing to help you do things.
+Seacrane is a thing to help you do things.
 ![MainHelp](./gifs/MainHelp_2x.gif)
 
 # Description/Summary
@@ -7,19 +7,19 @@ A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX
 # What do you use it for (Use-Cases)?
 |Use Case | Command(s)/Feature(s) |
 |-|-|
-|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](./wiki#built-in-webchat), QR file encode|
-|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](./wiki#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](./wiki#receive-a-file-via-http-httprecv))|
+|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](/wiki#built-in-webchat), QR file encode|
+|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](/wiki#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](/wiki#receive-a-file-via-http-httprecv))|
 |Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
-|I need to make a QRCode really quickly|[qrcode](./wiki#qrcode-encoderdecoder-qrcode)|
-|I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](./wiki#file-encryption)|
-|I need to decode a QRCode and dont want to use a cloud service|[qrcode](./wiki#qrcode-encoderdecoder-qrcode)|
+|I need to make a QRCode really quickly|[qrcode](/wiki#qrcode-encoderdecoder-qrcode)|
+|I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](/wiki#file-encryption)|
+|I need to decode a QRCode and dont want to use a cloud service|[qrcode](/wiki#qrcode-encoderdecoder-qrcode)|
 |On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS), portforward|
-|I want to copy *only* unique files from my bloated Download directory.| [filedups](./wiki#finding-duplicate-files-and-making-a-directory-snapshot-filedups)|
+|I want to copy *only* unique files from my bloated Download directory.| [filedups](/wiki#finding-duplicate-files-and-making-a-directory-snapshot-filedups)|
 |I need to extract all the URLs from a log file. | findurls|
 |I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
 |I'm on an embedded system with no compiler and there is no curl or wget| httpdl|
 |I'm on an embedded system with no compiler and there is no uuencode/base64| base64enc/base64dec, string_base64(enc/dec)|
-|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](./wiki#ocr-images-in-a-directory)|
+|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](/wiki#ocr-images-in-a-directory)|
 
 # Why?
 
@@ -62,11 +62,12 @@ They keep everything "level" as you go about doing the work.
 
 ![](./images/seacrane_splash.png)
 
-# Examples & Demos
+# Examples, Usage, & Demos
 Some examples of Seacrane usage.
 
 ## List of Commands
 ![MainHelp](./gifs/MainHelp_2x.gif)
+[GIF version](./gifs/MainHelp_2x.gif)
 [MP4 version](./screencaps/MainHelp.mp4)
 
 ## Built-in Webchat
@@ -76,13 +77,16 @@ Some examples of Seacrane usage.
 
 ### Webchat Setup
 ![WebChatSetup.gif](./gifs/WebChatSetup.gif)
+[GIF version](./gifs/WebChatSetup.gif)
 [MP4 version](./screencaps/WebChatSetup.mp4)
 
 ### Using Webchat
 ![WebchatDesktop.gif](./gifs/WebchatDesktop.gif)
+[GIF version](./gifs/WebchatDesktop.gif)
 [MP4 version](./screencaps/WebchatDesktop.mp4)
 
 ## Multicast Chat
+Too big to GIF.
 [MP4 version](./screencaps/MultiCastChat.mp4)
 
 ## SOCKS Proxy
@@ -94,13 +98,13 @@ To test this out we will:
 1. then use the Browser to browse to 192.168.7.140/getip (which is a special method in Seacrane to show the client's IPaddress. )
 1. If it works then then the IP reported should not be of the computer, it should be of the phone (which we are proxying through)
 
-### Step 1
+### SOCKs Proxy Step 1:
 Note the ip of the phone on the far right.
 | | |
 |-|-|
 |![seacrane_librem2.png](./images/seacrane_librem2.png)|![seacrane_librem.png](./images/seacrane_librem.png)|
 
-### Step 2
+### Step 2:
 We will use Firefox because we dont use it for anything else and maintains its own Proxy settings.
 ![socks_step2.png](./images/socks_step2.png)
 
@@ -113,6 +117,7 @@ IT WORKS!!!!!
 
 ## File Encryption
 ![Aes.gif](./gifs/Aes.gif)
+[GIF version](./gifs/Aes.gif)
 [MP4 version](./screencaps/Aes.mp4)
 
 ## String Encryption 
@@ -121,18 +126,22 @@ IT WORKS!!!!!
 ## QRCode Encoder/Decoder (qrcode)
 ![qrcodes.png](./images/qrcodes.png)
 ![QRCodes.gif](./gifs/QRCodes.gif)
+[GIF version](./gifs/QRCodes.gif)
 [MP4 version](./screencaps/QRCodes.mp4)
 
 ## Getting the local and public IP (getip)
 ![GetPublicIP.gif](./gifs/GetPublicIP.gif)
+[GIF version](./gifs/GetPublicIP.gif)
 [MP4 version](./screencaps/GetPublicIP.mp4)
 
 ## Receive a file via HTTP (httprecv)
 ![HTTPRECV.gif](./gifs/HTTPRECV.gif)
+[GIF version](./gifs/HTTPRECV.gif)
 [MP4 version](./screencaps/HTTPRECV.mp4)
 
 ## Share a directory via http (httpdir)
 ![Httpdir.gif](./gifs/Httpdir.gif)
+[GIF version](./gifs/Httpdir.gif)
 [MP4 version](./screencaps/Httpdir.mp4)
 
 ## HTTP downloader (httpdl)
@@ -141,6 +150,7 @@ IT WORKS!!!!!
 ## Finding Duplicate Files (and making a directory snapshot) (filedups)
 ![filedups.png](./images/filedups.png)
 ![filedups.gif](./gifs/filedups.gif)
+[GIF version](./gifs/filedups.gif)
 [MP4 version](./screencaps/filedups.mp4)
 
 ## Port Forwarding (portforward)
@@ -148,6 +158,7 @@ IT WORKS!!!!!
 
 ## Zip up a directory (zipdir)
 ![pwdAndZipdir.gif](./gifs/pwdAndZipdir.gif)
+[GIF version](./gifs/pwdAndZipdir.gif)
 [MP4 version](./screencaps/pwdAndZipdir.mp4)
 
 ## Base64 Encode/Decode and URL Encode/Decode
@@ -157,6 +168,7 @@ IT WORKS!!!!!
 ok, this didnt make it into seacrane ;-)
 https://hub.docker.com/r/sa7ori/ocrdocker
 ![ocrdockerbonus.gif](./gifs/ocrdockerbonus.gif)
+[GIF version](./gifs/ocrdockerbonus.gif)
 [Full 90second MP4 version](./screencaps/ocrdockerbonus.mp4)
 
 # Other features
