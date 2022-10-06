@@ -31,7 +31,7 @@ This includes stuff like:
 |I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
 |I'm on an embedded system with no compiler and there is no curl or wget| [httpdl](#http-downloader-httpdl)|
 |I'm on an embedded system with no compiler and there is no uuencode/base64| [base64enc/base64dec](#base64-encodedecode-and-url-encodedecode), string_base64(enc/dec)|
-|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](#ocr-images-in-a-directory)|
+|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this works](#ocr-images-in-a-directory)|
 
 # Why?
 
