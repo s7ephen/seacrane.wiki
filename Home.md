@@ -150,6 +150,9 @@ IT WORKS!!!!!
 ![pwdAndZipdir.gif](./gifs/pwdAndZipdir.gif)
 [MP4 version](./screencaps/pwdAndZipdir.mp4)
 
+## Base64 Encode/Decode and URL Encode/Decode
+![Base64encodeAndURLEncode.png](./images/Base64encodeAndURLEncode.png)
+
 ## OCR Images in a directory
 ok, this didnt make it into seacrane ;-)
 https://hub.docker.com/r/sa7ori/ocrdocker
