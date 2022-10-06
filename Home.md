@@ -120,13 +120,13 @@ This means:
 - No reliance on cloud services.
 - All commands must work across ALL target OS/Archs
 
-Quite a few features were coded up and added to Seacrane but didnt port across platforms/architectures, so they were excluded (with the exception of `qrcode` which doesnt work on some mips and 32-bit archs and is just excluded from their builds) I am open to suggestions and feature requests though.
+Quite a few features were coded up and added to Seacrane but didnt port across platforms/architectures, so they were excluded (with the exception of `qrcode` which doesnt work on some mips and 32-bit archs and is just excluded from there builds) I am open to suggestions and feature requests though.
 
 ## Why not use NCurses (or some other screen multiplexing) for stuff like the chat tool?
 The goal was to only add commands/features that could successfully work across all the target platforms/architectures. Readline/NCurses and some others break across some architectures and platforms. You'll note that there is even some dead code in the sourcetree (sshdcmd, ssdh, etc) that didnt port well.
 
 ## What's up with the Makefile?
-I know Golang has it's own stuff, and their are newfangled build automation blah blah blah...I am old and Makefiles work. 
+I know Golang has it's own stuff, and there are newfangled build automation blah blah blah...I am old and Makefiles work. 
 
 Some of the build targets need other stuff (e.g. Android needs the NDK/gomobile) so I broke up the Make commands to support builds from the different vms/containers I use for dev.
 
