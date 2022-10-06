@@ -59,6 +59,8 @@ Some examples of Seacrane usage.
 ## Multicast Chat
 
 ## Webchat
+https://github.com/s7ephen/seacrane/wiki/screencaps/WebChatSetup.mp4
+https://github.com/s7ephen/seacrane/wiki/screencaps/WebChatDesktop.mp4
 
 ## QRCode Encoder
 
