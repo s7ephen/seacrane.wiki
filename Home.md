@@ -1,6 +1,8 @@
 Seacrane is a thing to help you do things.
 ![MainHelp](./gifs/MainHelp_2x.gif)
 
+*Note: There are embedded video gifs throughout this markdown, but it seems that Github wont render them if javascript is disabled in your browser*
+
 # Description/Summary
 A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX, Android, MIPS, x86, ARM). 
 It is designed to hopefully relieve the tableflipping rage induced when you're trying to do simple things (quickly) as you move between machines/phones/embedded devices and DON'T want to install elaborate software or use yet another stupid cloud service. It packs all this stuff in a single binary.
