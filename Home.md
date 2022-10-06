@@ -7,19 +7,19 @@ A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX
 # What do you use it for (Use-Cases)?
 |Use Case | Command(s)/Feature(s) |
 |-|-|
-|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](/wiki#built-in-webchat), QR file encode|
-|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](/wiki#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](/wiki#receive-a-file-via-http-httprecv))|
+|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](#built-in-webchat), QR file encode|
+|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](#receive-a-file-via-http-httprecv))|
 |Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
-|I need to make a QRCode really quickly|[qrcode](/wiki#qrcode-encoderdecoder-qrcode)|
-|I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](/wiki#file-encryption)|
-|I need to decode a QRCode and dont want to use a cloud service|[qrcode](/wiki#qrcode-encoderdecoder-qrcode)|
-|On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS), portforward|
+|I need to make a QRCode really quickly|[qrcode](#qrcode-encoderdecoder-qrcode)|
+|I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](#file-encryption)|
+|I need to decode a QRCode and dont want to use a cloud service|[qrcode](#qrcode-encoderdecoder-qrcode)|
+|On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS),[portforward](#port-forwarding-portforward)|
 |I want to copy *only* unique files from my bloated Download directory.| [filedups](/wiki#finding-duplicate-files-and-making-a-directory-snapshot-filedups)|
 |I need to extract all the URLs from a log file. | findurls|
 |I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
-|I'm on an embedded system with no compiler and there is no curl or wget| httpdl|
-|I'm on an embedded system with no compiler and there is no uuencode/base64| base64enc/base64dec, string_base64(enc/dec)|
-|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](/wiki#ocr-images-in-a-directory)|
+|I'm on an embedded system with no compiler and there is no curl or wget| [httpdl](#http-downloader-httpdl)|
+|I'm on an embedded system with no compiler and there is no uuencode/base64| [base64enc/base64dec](#base64-encodedecode-and-url-encodedecode), string_base64(enc/dec)|
+|I have a directory full of images that I want to "grep" for text in the images.| not in seacrane, but [this does](#ocr-images-in-a-directory)|
 
 # Why?
 
