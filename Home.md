@@ -187,7 +187,7 @@ https://hub.docker.com/r/sa7ori/ocrdocker
 
 ## Cisco ios-style nested "submenu" commands.
 
-Might seem like a small thing but this is something extremely useful from the Python 'Cmd' module that is a must-have for a interactive cli framework.
+Might seem like a small thing but this is something extremely useful from the Python ['Cmd'](https://docs.python.org/3/library/cmd.html) module that is a must-have for a interactive cli framework.
 ![feature_cli_submenuing.png](./images/feature_cli_submenuing.png)
 
 ## Non-interactive mode
