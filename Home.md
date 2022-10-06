@@ -57,7 +57,7 @@ They keep everything "level" as you go about doing the work.
 Some examples of Seacrane usage.
 
 ## List of Commands
-![MainHelp](./gifs/MainHelp.gif)
+![MainHelp](./gifs/MainHelp_2x.gif)
 [MP4 version](./screencaps/MainHelp.mp4)
 
 ## Built-in Webchat
