@@ -21,8 +21,8 @@ You can obviously clone and compile the project yourself, but if you need a quic
 |OSX ARM|&#x2611;| [../bins/seacrane-osxarm](../bins/seacrane-osxarm) |
 |OSX x86| &#x2611; | [../bins/seacrane-osx](../bins/seacrane-osx) |
 |Android ARM| &#x2611; | [../bins/seacrane-android](../bins/seacrane-android) |
-|Android APK bundle| &#x1F5F9; | (coming) | 
-|Apple iOS (arm)|&#x1F5F9; built but not on App Store | NA | 
+|Android APK bundle| &#x1F5F8; | (coming) | 
+|Apple iOS (arm)| &#x1F5F8; built but not on App Store | NA | 
 |JS/WebAssembly| &#x10102; | NA | 
 
 ** *There is probably a better way to do a Download page, I will maybe setup [Github Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) sometime.*
