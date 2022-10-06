@@ -4,6 +4,23 @@ A thing to help you do things.
 # Description/Summary
 A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX, Android, MIPS, x86, ARM). 
 
+# What do you use it for (Use-Cases)?
+|Use Case | Command(s)/Feature(s) |
+|-|-|
+|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, Webchat, QR file encode|
+|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server (httpdir), Httpd Receive (httprecv)|
+|Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
+|I need to make a QRCode really quickly|qrcode|
+|I need to send a strongly encrypted file|aes_fileencrypt/aes_filedecrypt|
+|I need to decode a QRCode and dont want to use a cloud service|qrcode|
+|On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS), portforward|
+|I want to copy *only* unique files from my bloated Download directory.| filedups|
+|I need to extract all the URLs from a log file. | findurls|
+|I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
+|I'm on an embedded system with no compiler and there is no curl or wget| httpdl|
+|I'm on an embedded system with no compiler and there is no uuencode/base64| base64enc/base64dec, string_base64(enc/dec)|
+
+
 # Why?
 
 If you use a bunch of different devices, you probably already know why: moving between shells, servers, phones, routers, and other devices. When focusing on complex tasks nothing is more annoying than getting blocked by stupid simple tasks. For me it is the main driver for procrastination, annoyance, profanity, and (╯° °)╯︵ ┻━┻ 
@@ -37,22 +54,6 @@ Seacrane is named after these:
 They keep everything "level" as you go about doing the work.
 
 ![a](./images/seacrane_splash.png)
-
-# Use-Cases
-|Use Case | Command(s)/Feature(s) |
-|-|-|
-|Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, Webchat, QR file encode|
-|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server (httpdir), Httpd Receive (httprecv)|
-|Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
-|I need to make a QRCode really quickly|qrcode|
-|I need to send a strongly encrypted file|aes_fileencrypt/aes_filedecrypt|
-|I need to decode a QRCode and dont want to use a cloud service|qrcode|
-|On my network, only one of my computers is allowed to connect to the internet but another needs access.| Socksproxy, Socksproxy CONNECT (aka TCP over SOCKS), portforward|
-|I want to copy *only* unique files from my bloated Download directory.| filedups|
-|I need to extract all the URLs from a log file. | findurls|
-|I'm on an embedded system with no compiler and there is not netcat| nc_dash_l|
-|I'm on an embedded system with no compiler and there is no curl or wget| httpdl|
-|I'm on an embedded system with no compiler and there is no uuencode/base64| base64enc/base64dec, string_base64(enc/dec)|
 
 # Examples
 Some examples of Seacrane usage.
