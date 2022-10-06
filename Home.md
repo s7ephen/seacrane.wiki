@@ -25,7 +25,8 @@ A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX
 
 If you use a bunch of different devices, you probably already know why: moving between shells, servers, phones, routers, and other devices. When focusing on complex tasks nothing is more annoying than getting blocked by stupid simple tasks. For me it is the main driver for procrastination, annoyance, profanity, and (╯° °)╯︵ ┻━┻ 
 
-# What does it run on? Download
+# What does it run on? And Downloads:
+It runs on lots of stuff, phones, routers, desktops, whatever.
 You can obviously clone and compile the project yourself, but if you need a quick download:
 
 |OS Arch| Supported? | Download Link**|
@@ -45,6 +46,14 @@ You can obviously clone and compile the project yourself, but if you need a quic
 
 ** *There is probably a better way to do a Download page, I will maybe setup [Github Releases](https://docs.github.com/en/repositories/releasing-projects-on-github/about-releases) sometime.*
 
+# Seacrane on ..
+## Librem
+| | |
+|-|-|
+|![seacrane_librem2.png](./images/seacrane_librem2.png)|![seacrane_librem.png](./images/seacrane_librem.png)|
+
+## Router
+![seacrane_on_routers.png](./images/seacrane_on_routers.png)
 
 # Why the name?
 Seacrane is named after these:
@@ -53,9 +62,9 @@ Seacrane is named after these:
 
 They keep everything "level" as you go about doing the work.
 
-![a](./images/seacrane_splash.png)
+![](./images/seacrane_splash.png)
 
-# Examples
+# Examples & Demos
 Some examples of Seacrane usage.
 
 ## List of Commands
@@ -63,6 +72,9 @@ Some examples of Seacrane usage.
 [MP4 version](./screencaps/MainHelp.mp4)
 
 ## Built-in Webchat
+|setup|client|
+|-|-|
+|![webchat_setup.png](./images/webchat_setup.png)|![webchat_on_mobile.png](./images/webchat_on_mobile.png)|
 
 ### Webchat Setup
 ![WebChatSetup.gif](./gifs/WebChatSetup.gif)
@@ -75,11 +87,41 @@ Some examples of Seacrane usage.
 ## Multicast Chat
 [MP4 version](./screencaps/MultiCastChat.mp4)
 
+## SOCKS Proxy
+
+To test this out we will:
+1. run Seacrane on phone a phone "192.168.7.234", start the socks proxy there. 
+1. Then run seacrane webserver on a computer  "192.168.7.140"
+1. We will configure Firefox on the computer and configure it to connect out through the SOCKS proxy on the phone.
+1. then use the Browser to browse to 192.168.7.140/getip (which is a special method in Seacrane to show the client's IPaddress. )
+1. If it works then then the IP reported should not be of the computer, it should be of the phone (which we are proxying through)
+
+### Step 1
+Note the ip of the phone on the far right.
+| | |
+|-|-|
+|![seacrane_librem2.png](./images/seacrane_librem2.png)|![seacrane_librem.png](./images/seacrane_librem.png)|
+
+### Step 2
+We will use Firefox because we dont use it for anything else and maintains its own Proxy settings.
+![socks_step2.png](./images/socks_step2.png)
+
+### Step 3
+![socks_step3.png](./images/socks_step3.png)
+
+### Step 4 & 5
+IT WORKS!!!!!
+![socks_step4_and_step5.png](./images/socks_step4_and_step5.png)
+
 ## File Encryption
 ![Aes.gif](./gifs/Aes.gif)
 [MP4 version](./screencaps/Aes.mp4)
 
+## String Encryption 
+![stringencryption.png](./images/stringencryption.png)
+
 ## QRCode Encoder/Decoder (qrcode)
+![qrcodes.png](./images/qrcodes.png)
 ![QRCodes.gif](./gifs/QRCodes.gif)
 [MP4 version](./screencaps/QRCodes.mp4)
 
@@ -95,9 +137,16 @@ Some examples of Seacrane usage.
 ![Httpdir.gif](./gifs/Httpdir.gif)
 [MP4 version](./screencaps/Httpdir.mp4)
 
+## HTTP downloader (httpdl)
+![httpdl.png](./images/httpdl.png)
+
 ## Finding Duplicate Files (and making a directory snapshot) (filedups)
+![filedups.png](./images/filedups.png)
 ![filedups.gif](./gifs/filedups.gif)
 [MP4 version](./screencaps/filedups.mp4)
+
+## Port Forwarding (portforward)
+![portforward.png](./images/portforward.png)
 
 ## Zip up a directory (zipdir)
 ![pwdAndZipdir.gif](./gifs/pwdAndZipdir.gif)
@@ -109,8 +158,19 @@ https://hub.docker.com/r/sa7ori/ocrdocker
 ![ocrdockerbonus.gif](./gifs/ocrdockerbonus.gif)
 [Full 90second MP4 version](./screencaps/ocrdockerbonus.mp4)
 
+# Other features
 
-# Commands
+## Cisco ios-style nested "submenu" commands.
+
+Might seem like a small thing but this is something extremely useful from the Python 'Cmd' module that is a must-have for a interactive cli framework.
+![feature_cli_submenuing.png](./images/feature_cli_submenuing.png)
+
+## Non-interactive mode
+You can run most of the Seacrane commands from your shell without entering interactive mode.
+
+![feature_noninteractivecli.png](./images/feature_noninteractivecli.png)
+
+# Full list of Commands
 A summary of Seacrane Commands (similar to the 'help').
 
 | Command | Description |
@@ -147,8 +207,8 @@ A summary of Seacrane Commands (similar to the 'help').
 
 
 # Developer's Notes:
-This project was a warmup (and necessary tooling) for another larger project. For the Golang experts and purists,
-I was new to Go when this was written so my goal was to just "make it work". Lots of additions had to be removed because they didnt play well with other platforms or architectures. I may iterate on it publicly and polish quite a bit later, so if you have non-aesthetic tips or tricks, I am open to them. This project has since forked into a public and nonpublic version so maintaining the two may slow public improvements. In the very least, I hope it can serve as code examples and reusable patterns for anyone "simlarly minded". 
+This project was a few years in the works and at the time it was a warmup (and necessary tooling) for another larger project. For the Golang experts and purists,
+I was new to Go when this was written so my goal was to just "make it work" with few frills except for a few wishlist items (to find a python 'Cmd'-like module for golang, etc). Lots of additions had to be removed because they didnt play well with other platforms or architectures. I may iterate on it publicly and polish quite a bit later, so if you have non-aesthetic tips or tricks, I am open to them. This project has since forked into a public and nonpublic version so maintaining the two may slow public improvements. In the very least, I hope it can serve as code examples and reusable patterns for anyone "simlarly minded". 
 
 ## Why Golang?
 Since Golang is basically "Python with Pointers" or "Python that sh!ts binaries". If you've spent years fighting with swig,py2exe, cross-compiling C, LLVM, you can appreciate [Golang's ability to build target binaries](https://www.digitalocean.com/community/tutorials/building-go-applications-for-different-operating-systems-and-architectures) for [basically every architecture and OS](https://gist.github.com/lizkes/975ab2d1b5f9d5fdee5d3fa665bcfde6) from a syntactically easy language like Python. So Golang seemed perfect for a project like this where the core value proposition is "running everywhere" from a single portable binary.
@@ -172,9 +232,13 @@ I know Golang has it's own stuff, and there are newfangled build automation blah
 
 Some of the build targets need other stuff (e.g. Android needs the NDK/gomobile) so I broke up the Make commands to support builds from the different vms/containers I use for dev.
 
-Additionally, some commands were causing the Golang compiler to emit instructions that caused SIGILL on some platforms, so I broke things up in the Makefile to fiddle and sidestep. 
+Additionally, some commands were causing the Golang compiler to emit instructions that caused SIGILL on some platforms, so I broke things up in the Makefile to fiddle and sidestep. (see "Golang MIPS bad emit" below)
 
 I will eventually spend some time finding Golang's #PRAGMA equivalent...dunno what they are called: "conditional compiler directives"? I looked at how Golang handles them and it wasnt as simple as `#ifndef` or `#pragma` Anyway, there is probably a more efficient way to exclude some code blocks from some architecture builds in Golang.
+
+### Golang MIPS bad emit
+Seacrane on MIPS required  changing build-scripts around betwen `GOARCH=mips` and `GOARCH=mipsle` and adding `GOMIPS=softfloat`helped to avoid a illegal instruction segfault I was getting in the normal binary on OpenWRT MIPS
+![sigill_on_mips.png](./images/sigill_on_mips.png)
 
 ## Samples of some upcoming stuff:
 - Version numbers
@@ -187,4 +251,4 @@ I will eventually spend some time finding Golang's #PRAGMA equivalent...dunno wh
 - POST/GET for pastebin or similar services like http://transfer.sh or http://ix.io
 - WebDAV and MultiPart upload/download
 - simple sqllite/BerkleyDB query and edit tool.
-- lots more stuff from the private version.
+- more stuff from the private version.
