@@ -48,9 +48,7 @@ You can obviously clone and compile the project yourself, but if you need a quic
 
 # Seacrane on ..
 ## Librem
-| | |
-|-|-|
-|![seacrane_librem2.png](./images/seacrane_librem2.png)|![seacrane_librem.png](./images/seacrane_librem.png)|
+![seacrane_librem.png](./images/seacrane_librem.png)
 
 ## Router
 ![seacrane_on_routers.png](./images/seacrane_on_routers.png)
