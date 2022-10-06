@@ -56,44 +56,50 @@ They keep everything "level" as you go about doing the work.
 # Examples
 Some examples of Seacrane usage.
 
+## List of Commands
+![MainHelp](./gifs/MainHelp.gif)
+[MP4 version](./screencaps/MainHelp.mp4)
+
 ## Built-in Webchat
 
 ### Webchat Setup
-https://user-images.githubusercontent.com/27945/194397491-9fabf855-3603-470c-9a7d-4d7efdfed761.mp4
+![WebChatSetup.gif](./gifs/WebChatSetup.gif)
+[MP4 version](./screencaps/WebChatSetup.mp4)
 
 ### Using Webchat
-
-https://user-images.githubusercontent.com/27945/194397567-2552685f-40cd-4578-a650-a3fce2bf4801.mp4
+![WebchatDesktop.gif](./gifs/WebchatDesktop.gif)
+[MP4 version](./screencaps/WebchatDesktop.mp4)
 
 ## Multicast Chat
-
-https://user-images.githubusercontent.com/27945/194397657-46816e28-bed5-40b7-a96e-dfde6394eacb.mp4
+[MP4 version](./screencaps/MultiCastChat.mp4)
 
 ## File Encryption
-
-https://user-images.githubusercontent.com/27945/194398456-754feb17-84ea-4387-ab50-00e2336241c0.mp4
+![Aes.gif](./gifs/Aes.gif)
+[MP4 version](./screencaps/Aes.mp4)
 
 ## QRCode Encoder/Decoder (qrcode)
-https://user-images.githubusercontent.com/27945/194396970-a3d2fca3-037e-41ae-b9ff-f10ab01a8061.mp4
+![QRCodes.gif](./gifs/QRCodes.gif)
+[MP4 version](./screencaps/QRCodes.mp4)
 
 ## Getting the local and public IP (getip)
-https://user-images.githubusercontent.com/27945/194397324-5ef03f3a-323d-405e-9517-973fc855cfc2.mp4
+![GetPublicIP.gif](./gifs/GetPublicIP.gif)
+[MP4 version](./screencaps/GetPublicIP.mp4)
 
 ## Receive a file via HTTP (httprecv)
-
-https://user-images.githubusercontent.com/27945/194397954-b21caf27-aa8b-44a9-88b6-c28468edf64a.mp4
+![HTTPRECV.gif](./gifs/HTTPRECV.gif)
+[MP4 version](./screencaps/HTTPRECV.mp4)
 
 ## Share a directory via http (httpdir)
-
-https://user-images.githubusercontent.com/27945/194397981-8f6447ec-bb6f-4c22-9586-63b82a882b2e.mp4
+![Httpdir.gif](./gifs/Httpdir.gif)
+[MP4 version](./screencaps/Httpdir.mp4)
 
 ## Finding Duplicate Files (and making a directory snapshot) (filedups)
-
-https://user-images.githubusercontent.com/27945/194398642-bd55774d-58e3-45b5-9df5-70428d095df3.mp4
+![filedups.gif](./gifs/filedups.gif)
+[MP4 version](./screencaps/filedups.mp4)
 
 ## Zip up a directory (zipdir)
-
-https://user-images.githubusercontent.com/27945/194398725-eb85d267-c904-4eec-8c2a-5ecf649abcc1.mp4
+![pwdAndZipdir.gif](./gifs/pwdAndZipdir.gif)
+[MP4 version](./screencaps/pwdAndZipdir.mp4)
 
 
 # Commands
