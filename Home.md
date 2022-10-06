@@ -1,4 +1,4 @@
-[[toc]]
+![MainHelp](./gifs/MainHelp_2x.gif)
 
 # Description/Summary
 A multi-architecture multi-platform interactive multi-tool. (Windows, Linux, OSX, Android, MIPS, x86, ARM). 
