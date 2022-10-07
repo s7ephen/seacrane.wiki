@@ -126,7 +126,7 @@ We will use Firefox because we dont use it for anything else and maintains its o
 ![socks_step3.png](./images/socks_step3.png)
 
 ### Step 4 & 5
-IT WORKS!!!!!
+IT WORKS! The webserver thinks we are browsing from the phone and not the computer.
 ![socks_step4_and_step5.png](./images/socks_step4_and_step5.png)
 
 ## File Encryption
