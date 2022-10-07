@@ -22,7 +22,7 @@ This includes stuff like:
 |Use Case | Command(s)/Feature(s) |
 |-|-|
 |Need to quickly copy a URL from phone to my computer (or vice versa)| Multicast Chat, [Webchat](#built-in-webchat), [QR file encode](#qrcode-encoderdecoder-qrcode)|
-|Need to copy a file to my phone from computer| Http Download (httpdl), QR File Encode, Http Server ([httpdir](#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](#receive-a-file-via-http-httprecv))|
+|Need to copy a file to my phone from computer| Http Download ([httpdl](#http-downloader-httpdl)), QR File Encode, Http Server ([httpdir](#share-a-directory-via-http-httpdir)), Httpd Receive ([httprecv](#receive-a-file-via-http-httprecv))|
 |Want to chat on my LAN with friends quickly and easily.| Multicastchat, Webchat|
 |I need to make a QRCode really quickly|[qrcode](#qrcode-encoderdecoder-qrcode)|
 |I need to send a strongly encrypted file|[aes_fileencrypt/aes_filedecrypt](#file-encryption)|
