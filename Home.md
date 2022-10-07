@@ -106,10 +106,10 @@ Too big to GIF.
 ## SOCKS Proxy
 
 To test this out we will:
-1. run Seacrane on phone a phone "192.168.7.234", start the socks proxy there. 
-1. Then run seacrane webserver on a computer  "192.168.7.140"
+1. run Seacrane on a phone `192.168.7.234`, start the socks proxy there. 
+1. Then run seacrane webserver on a computer  `192.168.7.140`
 1. We will configure Firefox on the computer and configure it to connect out through the SOCKS proxy on the phone.
-1. then use the Browser to browse to 192.168.7.140/getip (which is a special method in the built-in Seacrane http server that shows the client's IPaddress. )
+1. then use the Browser to browse to `http://192.168.7.140/getip` (`/getip` is a special method in the built-in Seacrane http server that shows the client's IPaddress. )
 1. If it works then then the IP reported should not be of the computer, it should be of the phone (which we are proxying through)
 
 ### SOCKs Proxy Step 1:
