@@ -211,7 +211,7 @@ A summary of Seacrane Commands (similar to the 'help').
 | base64dec|               Base64 Decode a file and write it to disk. (gzip decompresses after b64 decode)|
 | base64enc|               Base64 Encode a file and write it to disk. (gzip compresses first)|
 | clear|                   clear the screen|
-| exit|                    exit the program|
+| exit|                    exit the program *BUT* can also be used for seacrane non-interactive mode. Example: `bash$ seacrane exit httpdir 7777 /home/s7/Downloads` will start an http server on port 7777 serving my Downloads directory, all directly from a single CLI command |
 | filedups|                Recursive into directory finding files with identical contents. Also saves a 'directory fingerprint' log to disk.|
 | findurls|                Find all URLs in a file printing some to screen and saving all to a file.|
 | getip|                   List all local network interfaces and their IPs (and other information)|
